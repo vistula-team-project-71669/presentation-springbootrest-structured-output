@@ -18,9 +18,9 @@
 
 ## Links
 
-- **GitHub Repository URL:** <https://github.com/vistula-team-project-73369/presentation-springbootrest-structured-output>
+- **GitHub Repository URL:** <https://github.com/vistula-team-project-71669/presentation-springbootrest-structured-output>
 - **YouTube Recording URL:** <https://youtu.be/lfyfxqeIO4Q>
-- **Direct PowerPoint Slides:** <https://github.com/vistula-team-project-73369/presentation-springbootrest-structured-output/blob/main/springbootrest_structured-output.pptx>
+- **Direct PowerPoint Slides:** <https://github.com/vistula-team-project-71669/presentation-springbootrest-structured-output/blob/main/springbootrest_structured-output.pptx>
 
 ---
 
@@ -32,8 +32,6 @@ After watching this presentation and reviewing the slides and diagrams, viewers 
 2. **Engineer reliable prompts and structured AI outputs (Topic A21):** Separate instruction policy from untrusted user input using System/User roles and XML delimiters, apply few-shot and key-ordered Structured Chain-of-Thought patterns, author strict JSON Schema contracts, explain how Constrained Decoding (FSM logit masking) outperforms prompt-only JSON and tool calling for REST backends, and bind schemas to Java Records using Spring AI `BeanOutputConverter`.
 3. **Architect resilient end-to-end Spring Boot + LLM pipelines:** Trace a full synchronous REST-to-LLM request lifecycle incorporating dual-layer validation (constrained syntax + Java business invariants), bounded retry loops with error hints, Java 21 Virtual Threads (`spring.threads.virtual.enabled=true`), explicit HTTP timeouts, Resilience4j circuit breakers, and deterministic manual-review fallbacks.
 4. **Evaluate real-world trade-offs and avoid production anti-patterns:** Compare Spring Boot against Quarkus and Python FastAPI, weigh hosted cloud LLM APIs against self-hosted Ollama models (GDPR, cost, accuracy), mitigate OWASP LLM Top 10 and thread-starvation pitfalls, and separate deterministic mocked CI builds from offline golden-dataset prompt evaluations.
-
-
 
 ---
 
@@ -105,6 +103,7 @@ presentation-springbootrest-structured-output/
 ## References
 
 ### Topic A11 — Spring Boot, REST & HTTP Standards
+
 1. **Spring Boot Official Reference Documentation:** <https://docs.spring.io/spring-boot/reference/>
 2. **Spring Framework Web MVC & Error Responses (`ProblemDetail`):** <https://docs.spring.io/spring-framework/reference/web/webmvc.html>
 3. **Jakarta Bean Validation 3.0 Specification:** <https://jakarta.ee/specifications/bean-validation/3.0/>
@@ -113,6 +112,7 @@ presentation-springbootrest-structured-output/
 6. **Resilience4j Official Documentation (Circuit Breaker & Retry Patterns):** <https://resilience4j.readme.io/docs>
 
 ### Topic A21 — Spring AI, Structured Outputs, Prompt Engineering & Security
+
 7. **Spring AI Official Reference — Structured Output Converter (`BeanOutputConverter`):** <https://docs.spring.io/spring-ai/reference/api/structured-output-converter.html>
 8. **Spring AI Official Reference — ChatClient API & Prompt Templates:** <https://docs.spring.io/spring-ai/reference/api/chatclient.html>
 9. **OpenAI API Documentation — Structured Outputs & JSON Schema:** <https://platform.openai.com/docs/guides/structured-outputs>
@@ -121,4 +121,5 @@ presentation-springbootrest-structured-output/
 12. **Ollama Documentation — Structured Outputs:** <https://ollama.com/blog/structured-outputs>
 
 ### Visual Asset Attribution & Licensing
+
 - All three technical diagrams embedded inside `springbootrest_structured-output.pptx` (Slides 7, 20, and 24) are **100% original works** created by the authors. No copyrighted third-party images were reused.
